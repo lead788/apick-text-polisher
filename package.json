@@ -1,0 +1,25 @@
+{
+  "name": "apick-text-polisher",
+  "version": "1.0.0",
+  "description": "문장 다듬기 도구 — 초안 문장을 읽기 좋은 문장으로 다듬어 줍니다. 공지·메일 초안 정리에 씁니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "text-polisher": "bin/text-polisher.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/text-polisher.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "ai",
+    "writing"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}

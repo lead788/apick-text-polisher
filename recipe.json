@@ -1,0 +1,32 @@
+{
+  "id": "apick-text-polisher",
+  "bin": "text-polisher",
+  "title": "문장 다듬기 도구",
+  "description": "초안 문장을 읽기 좋은 문장으로 다듬어 줍니다. 공지·메일 초안 정리에 씁니다.",
+  "usage": "<텍스트 파일|-> --yes",
+  "input": {
+    "type": "text",
+    "normalize": "text"
+  },
+  "options": [],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/llm/text_polish",
+      "params": {
+        "text": "{input}"
+      }
+    }
+  ],
+  "columns": [
+    {
+      "name": "다듬은 문장",
+      "path": [
+        "polished",
+        "result",
+        "text"
+      ]
+    }
+  ],
+  "highCost": true
+}
